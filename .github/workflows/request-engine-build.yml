@@ -1,0 +1,20 @@
+name: Request verified engine build
+on:
+  push:
+    branches: ['preview/verified-fork-maintenance']
+    paths: ['.github/workflows/request-engine-build.yml']
+permissions:
+  actions: write
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'leading-playground/flexicontent' && github.event.before == 'f5874102c300af6da73eecdaa82f6db91b11de6a' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Request the existing Pages workflow on the synced commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/leading-playground/flexicontent/git/ref/heads/main --jq .object.sha)" = "297a8bbf02f900f579743421415502b0db88b75e"
+          gh workflow run fork-pages.yml --repo leading-playground/flexicontent --ref main
