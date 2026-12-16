@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "sync": true,
+  "extensions": [
+    {
+      "deploy": "flexicontent",
+      "index": 0,
+      "source": {
+        "type": "github",
+        "repository": "FLEXIcontent/flexicontent-cck",
+        "archive": true,
+        "version": "5.5"
+      }
+    }
+  ]
+}
