@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="file" method="upgrade">
+  <name>Recipe Lab sample data</name>
+  <version>1.0.0</version>
+  <description>Prepare the FLEXIcontent demonstration on a new Joomla site.</description>
+  <scriptfile>script.php</scriptfile>
+  <fileset/>
+</extension>

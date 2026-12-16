@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "brand": {
+    "name": "Recipe Lab",
+    "title": "Recipe Lab (FLEXIcontent demo)",
+    "productLabel": "RECIPE LAB",
+    "footer": {
+      "company": "Recipe Lab",
+      "credit": "Independent FLEXIcontent demo",
+      "url": "https://github.com/leading-playground/flexicontent/tree/main/site#readme"
+    },
+    "description": "Browse recipes, filter by ingredient and explore the fields behind each recipe.",
+    "logo": "assets/logo.png",
+    "favicon": "assets/favicon.png",
+    "colors": {
+      "dark": {
+        "header-start": "#0A2232",
+        "header-end": "#164B51",
+        "focus": "#AFF8D4"
+      },
+      "light": {
+        "header-start": "#E9F8F4",
+        "header-end": "#FFF1D9",
+        "focus": "#105C50"
+      }
+    }
+  },
+  "features": {
+    "launchMedia": false,
+    "deployments": false,
+    "editor": false,
+    "database": false,
+    "settings": false,
+    "repositoryLinks": false,
+    "guides": false,
+    "backups": false,
+    "upload": false,
+    "download": false,
+    "credentials": false,
+    "share": false,
+    "mail": false,
+    "phpVersion": false,
+    "joomlaVersion": false,
+    "phpSettings": false
+  },
+  "defaults": {
+    "phpVersion": "8.4",
+    "immediate": true,
+    "toolbarReset": true
+  }
+}

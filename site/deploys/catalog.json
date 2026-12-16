@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "default": "flexicontent",
+  "deploys": [
+    {
+      "id": "flexicontent",
+      "title": "FLEXIcontent",
+      "file": "./flexicontent.json",
+      "joomla": [
+        "6"
+      ]
+    }
+  ]
+}
