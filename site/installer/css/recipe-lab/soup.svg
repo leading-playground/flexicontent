@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+<title>Carrot soup with a swirl of cream and fresh herbs</title>
+<defs>
+ <g id="seed"><path fill="#67532b" d="M0 1Q8-5 15 1Q7 7 0 1Z"/><path fill="#a59952" d="M0 0Q7-7 15 0Z"/></g>
+ <g id="herb"><path fill="#236748" d="M0 0Q4-32 35-27Q31 0 0 0"/><path fill="#90b547" d="M0 0Q14-12 35-27Q9-32 0 0"/></g>
+</defs>
+<circle cx="157" cy="163" r="128" fill="#51250b" opacity=".13"/>
+<circle cx="147" cy="149" r="125" fill="#b85231"/>
+<circle cx="147" cy="144" r="126" fill="#fff8e8"/>
+<circle cx="147" cy="144" r="116" fill="none" stroke="#dc7440" stroke-width="3" stroke-dasharray="3 9"/>
+<circle cx="147" cy="144" r="107" fill="#c34119"/>
+<circle cx="151" cy="148" r="102" fill="#f57c23"/>
+<path fill="#ff9c32" d="M65 199Q43 141 87 84Q133 47 214 80C148 69 64 97 65 199M217 114C205 229 101 181 109 132C100 211 236 210 217 114"/>
+<path fill="#fff4c7" d="M225 144C238 243 77 259 64 157C54 78 169 50 198 117C229 189 105 212 98 153C92 111 161 88 170 132C151 101 97 124 109 157C122 196 210 179 188 125C167 68 59 84 74 157C94 249 221 223 225 144"/>
+<g fill="#fff4c7"><circle cx="120" cy="74" r="4"/><circle cx="186" cy="207" r="4.5"/><circle cx="191" cy="197" r="2"/><circle cx="156" cy="74" r="2"/><circle cx="88" cy="174" r="3"/></g>
+<use xlink:href="#seed" transform="translate(147 192) rotate(-18)"/><use xlink:href="#seed" transform="translate(168 208) rotate(-44)"/><use xlink:href="#seed" transform="translate(111 111) rotate(10)"/><use xlink:href="#seed" transform="translate(90 130) rotate(-53)"/><use xlink:href="#seed" transform="translate(178 184) rotate(-23)"/><use xlink:href="#seed" transform="translate(108 83) rotate(55)"/>
+<use xlink:href="#herb" x="144" y="148"/><use xlink:href="#herb" transform="translate(144 148) rotate(68) scale(.8)"/><use xlink:href="#herb" transform="translate(144 148) rotate(157) scale(.7)"/><use xlink:href="#herb" transform="translate(144 148) rotate(-72) scale(.62)"/>
+<use xlink:href="#herb" transform="translate(31 38) rotate(107) scale(.69)"/><use xlink:href="#herb" transform="translate(32 39) rotate(25) scale(.51)"/>
+<use xlink:href="#seed" transform="translate(245 254) rotate(-35)"/><use xlink:href="#seed" transform="translate(262 259) rotate(45)"/>
+</svg>

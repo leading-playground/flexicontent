@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+<title>Honey glazed carrots with thyme</title>
+<defs>
+ <g id="carrot">
+  <path fill="#b94b17" d="M0 9Q-1-3 17 0L153 13Q165 17 152 21L16 35Q0 37 0 26Z"/>
+  <path fill="#f88c29" d="M0 8Q1-3 15 0L155 13Q162 16 155 17L12 28Q0 28 0 19Z"/>
+  <path fill="#ffbc49" d="M3 9Q3 1 16 3L132 13L12 9Q3 13 3 9"/>
+  <path fill="none" stroke="#be4d17" stroke-width="3" stroke-linecap="round" d="M28 3l-1 8M56 24v-5M79 8v4M101 20v-4"/>
+ </g>
+ <g id="thyme" fill="#29573b">
+  <path d="M0 0Q24 2 57 22" stroke="#29573b" stroke-width="2" fill="none"/>
+  <path d="M12 2Q0-10-9-5Q-6 3 12 2M20 6Q11-11 4-12Q2-1 20 6M19 5Q3 4 0 12Q9 17 19 5M33 10Q32-2 23-7Q18 2 33 10M35 12Q19 6 17 18Q27 20 35 12M46 16Q48 2 39 1Q34 7 46 16M51 18Q38 14 34 23Q42 29 51 18"/>
+ </g>
+</defs>
+<circle cx="158" cy="161" r="127" fill="#182f25" opacity=".13"/>
+<circle cx="147" cy="148" r="127" fill="#14544d"/>
+<circle cx="147" cy="143" r="125" fill="#fdf7df"/>
+<circle cx="147" cy="143" r="115" fill="#e2ebd7" stroke="#5d9487" stroke-width="3"/>
+<circle cx="147" cy="143" r="105" fill="none" stroke="#74a294" stroke-width="3" stroke-dasharray="3 8"/>
+<g transform="rotate(-33 148 142)">
+ <use xlink:href="#carrot" transform="translate(92 66) scale(.8)"/>
+ <use xlink:href="#carrot" transform="translate(229 133) rotate(179)"/>
+ <use xlink:href="#carrot" transform="translate(63 133) rotate(-5)"/>
+ <use xlink:href="#carrot" transform="translate(225 193) rotate(179)"/>
+ <use xlink:href="#carrot" transform="translate(84 186) scale(.75)"/>
+ <path fill="none" stroke="#ffdc73" opacity=".83" stroke-width="4" stroke-linecap="round" d="M141 79Q95 112 137 104T177 122Q176 134 130 154T138 169Q246 142 150 201"/>
+</g>
+<use xlink:href="#thyme" transform="translate(197 94) rotate(113)"/>
+<use xlink:href="#thyme" transform="translate(74 172) rotate(-24) scale(.83)"/>
+<use xlink:href="#thyme" transform="translate(244 266) rotate(-62)"/>
+<use xlink:href="#thyme" transform="translate(44 21) rotate(73) scale(.7)"/>
+<path d="M97 157l3 1M182 160l2 4M145 171l3-2M166 145l4-1M118 107l1 4M120 176l4-1M178 112l-3 2M152 101l4-3M146 137l3 2" fill="none" stroke="#fff5c8" stroke-linecap="round" stroke-width="4"/>
+</svg>

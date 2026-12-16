@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+<title>Chickpeas, cucumber, parsley and lemon</title>
+<defs>
+ <g id="bean"><path fill="#cd7a2a" d="M-14 0C-12-10-1-14 6-10L11-13L12-6C20 13-11 23-14 0"/><path fill="#ffcf77" d="M-14 0C-12-10-1-14 6-10L11-13L12-6C15 7-9 19-14 0"/><path stroke="#fff0ba" stroke-width="4" stroke-linecap="round" fill="none" d="M-8-2Q-6-7 0-6"/></g>
+ <g id="leaf"><path fill="#315d39" d="M0 0Q-38-35 14-60Q43-25 0 0"/><path fill="#89b53d" d="M0 0Q-38-35 14-60Z"/><path stroke="#d5e482" stroke-width="2" d="M0 1L11-49"/></g>
+ <g id="cuk"><circle r="24" fill="#186847"/><circle r="20" fill="#cee696"/><path fill="#89b666" d="M0-2Q-10-16 0-16Q10-16 0-2M-2 1Q-10 16-15 6Q-18-2-2 1M2 1Q10 16 15 6Q18-2 2 1"/></g>
+</defs>
+<circle cx="159" cy="161" r="128" fill="#422609" opacity=".13"/>
+<circle cx="147" cy="148" r="126" fill="#458476"/>
+<circle cx="147" cy="144" r="126" fill="#fffcdf"/>
+<circle cx="147" cy="144" r="117" fill="none" stroke="#4a9b89" stroke-width="3" stroke-dasharray="18 5"/>
+<circle cx="147" cy="144" r="105" fill="#387849"/>
+<g transform="translate(147 144)">
+ <use xlink:href="#leaf" transform="translate(39 -27) rotate(34)"/>
+ <use xlink:href="#leaf" transform="translate(41 5) rotate(112)"/>
+ <use xlink:href="#leaf" transform="translate(5 14) rotate(151) scale(1.4)"/>
+ <use xlink:href="#leaf" transform="translate(-28 31) rotate(201)"/>
+ <use xlink:href="#leaf" transform="translate(-40 18) rotate(244)"/>
+ <use xlink:href="#leaf" transform="translate(-45 -24) rotate(-68)"/>
+ <use xlink:href="#leaf" transform="translate(-25 -33) rotate(-21)"/>
+ <use xlink:href="#cuk" x="-67" y="-40"/><use xlink:href="#cuk" x="-5" y="-70"/><use xlink:href="#cuk" x="61" y="44"/><use xlink:href="#cuk" x="-54" y="48"/>
+ <use xlink:href="#bean" x="-40" y="-60"/><use xlink:href="#bean" x="-37" y="-29"/><use xlink:href="#bean" x="-10" y="-41"/><use xlink:href="#bean" x="24" y="-52"/>
+ <use xlink:href="#bean" x="-77" y="-6"/><use xlink:href="#bean" x="-51" y="0"/><use xlink:href="#bean" x="-25" y="-8"/><use xlink:href="#bean" x="7" y="-16"/><use xlink:href="#bean" x="63" y="-6"/>
+ <use xlink:href="#bean" x="-26" y="29"/><use xlink:href="#bean" x="0" y="12"/><use xlink:href="#bean" x="18" y="37"/><use xlink:href="#bean" x="39" y="11"/>
+ <use xlink:href="#bean" x="-19" y="64"/><use xlink:href="#bean" x="-1" y="86"/><use xlink:href="#bean" x="28" y="75"/>
+ <use xlink:href="#leaf" transform="translate(-13 16) rotate(208) scale(.55)"/><use xlink:href="#leaf" transform="translate(-13 16) rotate(264) scale(.5)"/>
+ <g transform="translate(62 -61) rotate(45)">
+  <path fill="#e7a91f" d="M-52 0A52 52 0 0 0 52 0Z"/>
+  <path fill="#ffd72a" stroke="#fffbcd" stroke-width="5" d="M-45 0A45 45 0 0 0 45 0ZM-35 28L0 0V45M0 0L35 28"/>
+ </g>
+</g>
+<use xlink:href="#bean" transform="translate(257 251) rotate(-25) scale(.77)"/><use xlink:href="#leaf" transform="translate(43 51) rotate(-28) scale(.55)"/>
+</svg>

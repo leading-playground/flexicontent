@@ -1,0 +1,139 @@
+/* Recipe Lab, Cassiopeia + FLEXIcontent Grid. SPDX-License-Identifier: GPL-2.0-or-later */
+body.com_flexicontent {
+  --ink: #163e36;
+  --accent: #13644e;
+  --line: #dbdfd6;
+  --serif: Georgia, "Times New Roman", serif;
+  --page: min(1140px, 93vw);
+  background: #f8f8f1;
+  color: var(--ink);
+}
+.com_flexicontent .container-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--ink);
+  padding: 1.05rem calc((100% - var(--page)) / 2);
+  gap: 1rem;
+}
+.com_flexicontent .container-header .grid-child { padding: 0; width: auto; margin: 0; }
+.com_flexicontent .navbar-brand { display: flex; gap: 1.2rem; align-items: center; margin: 0; padding: 0; }
+.com_flexicontent .brand-logo { font: bold 1.75rem var(--serif); letter-spacing: -.04em; color: white; text-decoration: none; }
+.com_flexicontent .site-description { margin: 0; color: #c5dfcc; font-size: .93rem; }
+.com_flexicontent .container-nav .mod-menu { margin: 0; font-weight: 600; }
+.com_flexicontent .site-grid { display: block; width: var(--page); margin: 0 auto; }
+.com_flexicontent .container-component { margin: 0; padding: 1rem 0 2rem; }
+.view-category .mod-breadcrumbs__wrapper { display: none; }
+#flexicontent .buttons { margin-top: .45rem; }
+#flexicontent .fc_feedbutton { font-size: .85rem; color: var(--accent); }
+#flexicontent h1 { font: bold clamp(2rem,4vw,2.9rem)/1.12 var(--serif); letter-spacing: -.035em; color: var(--ink); margin: 0 0 .9rem; }
+
+/* The native text search, choice widgets and actions stay in a single row on wide screens. */
+#flexicontent #adminForm .fc_filter_set {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr auto;
+  gap: 1.25rem;
+  align-items: end;
+  width: 100%;
+  background: #e9efe4;
+  border-radius: 14px;
+  padding: .9rem 1.25rem 1.2rem !important;
+}
+#flexicontent #adminForm .fc_filter_line {
+  margin: 0; padding: 0; display: block; min-width: 0; width: 100%; border: 0;
+}
+#flexicontent #adminForm .fc_filter_label {
+  color: var(--ink); font-weight: 600; font-size: .85rem; text-align: left;
+  margin: 0 0 .2rem; width: 100%; display: block; float: none;
+}
+#flexicontent #adminForm .fc_filter_html { display: flex; align-items: center; gap: .45rem; width: 100%; margin: 0; }
+#flexicontent #adminForm .fc_filter_html > * { flex: 1; margin: 0; min-width: 0; }
+#flexicontent #adminForm .choices__inner, #flexicontent #adminForm #adminForm_filter {
+  background: white; border: 1px solid #b5c9bb; border-radius: 7px; height: 40px !important; min-height: 40px !important; color: var(--ink);
+}
+#flexicontent #adminForm .fc_buttons { display: flex; gap: .6rem; }
+#flexicontent #adminForm .fc_buttons button { border: 1px solid #789784; height: 40px; padding: 0 1.2rem; border-radius: 7px; font-weight: 600; }
+#flexicontent #adminForm .fc_buttons .btn-success { background: var(--accent); color: white; }
+#flexicontent #item_total { padding: .45rem 0; color: #526b61; font-size: .88rem; }
+
+/* Match the article link, so sorting or filtering never swaps the illustrations. */
+#flexicontent .fc-item-standard:has(a[href*="carrot-and-ginger-soup"]), #flexicontent.fcitem3 {
+  --art: url("recipe-lab/soup.svg"); --plate: #f9dcac;
+}
+#flexicontent .fc-item-standard:has(a[href*="honey-glazed-carrots"]), #flexicontent.fcitem4 {
+  --art: url("recipe-lab/carrots.svg"); --plate: #d8e7d2;
+}
+#flexicontent .fc-item-standard:has(a[href*="lemon-chickpea-salad"]), #flexicontent.fcitem1 {
+  --art: url("recipe-lab/salad.svg"); --plate: #f6e9aa;
+}
+#flexicontent .fc-item-standard:has(a[href*="smoky-roasted-chickpeas"]), #flexicontent.fcitem2 {
+  --art: url("recipe-lab/roast.svg"); --plate: #f1c7ac;
+}
+#flexicontent .standard-block.fc-items-block {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.15rem; margin: 0; width: 100%;
+}
+#flexicontent .standard-block .fc-item-block-standard-wrapper,
+#flexicontent .standard-block .fc_newslist_item {
+  display: block; min-width: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0;
+}
+#flexicontent .standard-block .fc-item-standard, article#flexicontent.fcitems {
+  position: relative; isolation: isolate; background: #fffefa;
+  border: 1px solid var(--line); box-shadow: 0 3px 12px #243c2d08 !important; border-radius: 18px; overflow: hidden;
+}
+#flexicontent .standard-block .fc-item-standard {
+  min-height: 222px; height: 100%; padding: .85rem 1.25rem .85rem calc(37% + 1.25rem) !important;
+  display: flex; flex-direction: column; justify-content: center;
+}
+#flexicontent .standard-block .fc-item-standard::before, article#flexicontent.fcitems::before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 37%;
+  background: var(--plate, #e8eee1) var(--art, none) center / 92% auto no-repeat;
+}
+#flexicontent .standard-block .content_standard { padding: 0; margin: 0; }
+#flexicontent .standard-block h2.fcitem_title { font: bold clamp(1.32rem,2vw,1.65rem)/1.1 var(--serif); margin: 0; letter-spacing: -.025em; }
+#flexicontent .standard-block .fcitem_title a { color: var(--ink); text-decoration: none; }
+#flexicontent .standard-block .fcitem_title a:hover { text-decoration: underline; }
+#flexicontent .standard-block .fcitem_text, #flexicontent .standard-block .fcitem_text p {
+  color: #53645d; font-size: .96rem; line-height: 1.4; margin: .45rem 0; padding: 0;
+}
+#flexicontent .standard-block .lineinfo { padding: .1rem 0 .6rem; margin: 0; border: 0; }
+#flexicontent .standard-block .element.field_ingredient { margin: 0; }
+#flexicontent .standard-block .label.field_ingredient { display: none; }
+#flexicontent .standard-block .value.field_ingredient {
+  display: inline-block; border-radius: 20px; background: #eaf1dd; font-size: .8rem;
+  line-height: 1.5; padding: 2px 11px; color: #375c2e; font-weight: 600;
+}
+#flexicontent .standard-block footer.fc_block { margin: auto 0 0; border: 0; padding: 0; }
+#flexicontent .standard-block .fcitem_readon { text-align: left !important; padding: 0; margin: 0; }
+#flexicontent .standard-block .fcitem_readon a.btn {
+  padding: .2rem 0; font-size: .93rem; font-weight: 600; color: var(--accent); background: transparent; border: 0;
+}
+
+/* Recipe details */
+article#flexicontent.fcitems { min-height: 390px; padding: 3rem 5% 3rem 42%; }
+article#flexicontent.fcitems .infoblock { width: auto; border: 0; background: #ecf2e4; border-radius: .6rem; padding: .8rem 1.2rem; }
+article#flexicontent.fcitems .description { margin: 1rem 0; line-height: 1.6; font-size: 1.08rem; }
+article#flexicontent.fcitems h3 { font: bold 1.7rem var(--serif); color: var(--ink); }
+
+@media (max-width: 1040px) {
+  #flexicontent .standard-block.fc-items-block { grid-template-columns: 1fr; }
+  #flexicontent .standard-block .fc-item-standard::before { background-size: auto 91%; }
+  #flexicontent #adminForm .fc_filter_set { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  #flexicontent #adminForm .fc_filter_text_search { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .com_flexicontent .navbar-brand { display: block; }
+  .com_flexicontent .site-description { display: none; }
+  #flexicontent #adminForm .fc_filter_set { grid-template-columns: 1fr; padding: .85rem !important; }
+  #flexicontent .standard-block .fc-item-standard, article#flexicontent.fcitems {
+    padding: 194px 1.15rem 1.1rem !important; min-height: 0;
+  }
+  #flexicontent .standard-block .fc-item-standard::before, article#flexicontent.fcitems::before {
+    width: 100%; height: 174px; background-size: auto 96%;
+  }
+}
+
+/* Grid includes high-priority utility rules for its own card spacing. */
+#flexicontent .standard-block .fcitem_title_box { padding: 0 !important; }
+#flexicontent .standard-block footer.fc_block { position: static !important; }
+#flexicontent .standard-block .content_standard { width: 100% !important; }
+#flexicontent .fcfilter_form_outer, #flexicontent .fc_filter_box { padding: 0; margin: 0; }

@@ -6,6 +6,8 @@ A fresh visit opens **FLEXIcontent → Items** in the administrator. Inspect the
 
 The Joomla 6 recipe installs FLEXIcontent and a small [sample installer](installer/script.php). The installer prepares the Recipe type, form fields, access records, two ingredients and four articles on an empty site. It connects the existing home menu entry to the Recipes category and sets the Cassiopeia site title. The header logo comes from the extension and the animated loader comes from Joomla.
 
+The installer also hides the public login module, moves the menu to the header and installs [Cassiopeia styles](installer/css/user.css) with four [original recipe illustrations](installer/css/recipe-lab). The artwork loads locally.
+
 The browser PHP runtime lacks `GLOB_BRACE` and MySQLi. In the sandbox copy of FLEXIcontent 5.5 the installer changes a LESS lookup from `*.{less}` to `*.less` and routes the direct listing queries through Joomla’s database driver. The downloaded package and Playground engine stay unchanged. Recheck these two adjustments before updating FLEXIcontent.
 
 To rebuild the sample ZIP, run `bash site/installer/build.sh` with Info-ZIP installed. Update its SHA-256 in `site/deploys/flexicontent.json` before publishing the ZIP and recipe together. The [site profile](playground.json) controls the branding, immediate launch and toolbar reset. Keep the upstream workflow unchanged.

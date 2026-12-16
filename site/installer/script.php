@@ -229,6 +229,10 @@ PHP;
         $component = (int) $db->setQuery("SELECT extension_id FROM #__extensions WHERE $where")->loadResult();
         $db->setQuery("UPDATE #__menu SET title='Recipes', component_id=$component,
             link='index.php?option=com_flexicontent&view=category&cid=2', params='{}' WHERE id=$home")->execute();
+        // Keep the Recipes link in the header. A public catalogue needs no login box.
+        $db->setQuery("UPDATE #__modules SET published=0 WHERE client_id=0 AND module='mod_login'")->execute();
+        $db->setQuery("UPDATE #__modules SET position='menu', showtitle=0
+            WHERE client_id=0 AND module='mod_menu' AND position='sidebar-right'")->execute();
         $style = "client_id=0 AND template='cassiopeia' AND home='1'";
         $settings = json_decode($db->setQuery("SELECT params FROM #__template_styles WHERE $style")->loadResult() ?: '{}', true);
         $settings['siteTitle'] = 'Recipe Lab';
