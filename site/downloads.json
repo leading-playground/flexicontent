@@ -1,0 +1,12 @@
+{
+  "placement": "both",
+  "extensions": [
+    {
+      "deploy": "flexicontent",
+      "index": 0,
+      "name": "FLEXIcontent",
+      "url": "https://github.com/FLEXIcontent/flexicontent-cck/archive/refs/tags/v5.5.zip",
+      "sha256": "f1739c25ceea41558154f479f68571ee75ac40c3c8c9d0e764c36356b0684450"
+    }
+  ]
+}
